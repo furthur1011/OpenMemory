@@ -1,6 +1,6 @@
 {
     "name": "openmemory-js",
-    "version": "0.1.1",
+    "version": "0.3.0",
     "description": "JavaScript SDK for OpenMemory - Long term AI memory system",
     "main": "dist/index.js",
     "module": "dist/index.esm.js",
@@ -20,7 +20,7 @@
         "semantic-search"
     ],
     "author": "nullure",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "devDependencies": {
         "@rollup/plugin-typescript": "^11.1.5",
         "@types/jest": "^29.5.8",
