@@ -730,6 +730,13 @@ make test
                     <sub><b>Lawrence Sinclair</b></sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/furthur1011">
+                    <img src="https://avatars.githubusercontent.com/u/62081024?v=4" width="100;" alt="furthur1011"/>
+                    <br />
+                    <sub><b>nowh3re</b></sub>
+                </a>
+            </td>
 		</tr>
 	<tbody>
 </table>
